@@ -59,7 +59,3 @@ Tune these values near the top of `src/N0M.ino`:
 - The sketch is preserved as supplied for this project; it has not been independently compiled or hardware-tested here.
 - Check the installed `HijelHID_BLEMouse` library version for compatibility.
 - This project uses Bluetooth HID on the classic ESP32; it is not a native USB-HID mouse.
-
-## Name
-
-**N0M** stands for **Not an Ordinary Mouse**.
